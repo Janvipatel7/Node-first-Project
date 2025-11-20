@@ -1,0 +1,18 @@
+[1,762,772,509,521] server started successfully and requested page : /[1,762,772,509,701] server started successfully and requested page : /favicon.ico[11/10/2025, 4:32:40 PM] server started successfully and requested page : /[11/10/2025, 4:32:40 PM] server started successfully and requested page : /favicon.ico
+[11/10/2025, 4:32:53 PM] server started successfully and requested page : /
+[11/10/2025, 4:32:53 PM] server started successfully and requested page : /favicon.ico
+[11/10/2025, 4:33:13 PM] server started successfully and requested page : /about
+[11/10/2025, 4:33:14 PM] server started successfully and requested page : /favicon.ico
+[11/10/2025, 4:33:27 PM] server started successfully and requested page : /jabci
+[11/10/2025, 4:33:27 PM] server started successfully and requested page : /favicon.ico
+[11/11/2025, 9:57:40 PM] server started successfully and requested page : /
+[11/11/2025, 9:57:42 PM] server started successfully and requested page : /favicon.ico
+[11/11/2025, 10:01:39 PM] server started successfully and requested page : /skill
+[11/11/2025, 10:01:39 PM] server started successfully and requested page : /favicon.ico
+[11/11/2025, 10:01:49 PM] server started successfully and requested page : /favicon.ico
+[11/11/2025, 10:19:51 PM] server started successfully and requested page : /
+[11/11/2025, 10:19:52 PM] server started successfully and requested page : /favicon.ico
+[11/11/2025, 10:19:58 PM] server started successfully and requested page : /skill
+[11/11/2025, 10:19:58 PM] server started successfully and requested page : /favicon.ico
+[11/11/2025, 10:24:46 PM] server started successfully and requested page : /skill
+[11/11/2025, 10:24:46 PM] server started successfully and requested page : /favicon.ico
